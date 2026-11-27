@@ -16,7 +16,6 @@ from hat.event import common
 import hat.event.eventer
 
 def main():
-    aio.init_asyncio()
     with contextlib.suppress(asyncio.CancelledError):
         aio.run_asyncio(async_main())
 

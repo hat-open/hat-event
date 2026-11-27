@@ -262,7 +262,6 @@ def main():
     else:
         raise ValueError('unsupported action')
 
-    aio.init_asyncio()
     with contextlib.suppress(asyncio.CancelledError):
         return aio.run_asyncio(co)
 
