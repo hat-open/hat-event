@@ -5,7 +5,7 @@ import aiohttp.web
 
 from hat import aio
 from hat import json
-from hat import juggler
+from hat.drivers import juggler
 from hat.drivers import net
 
 from hat.event import eventer
@@ -43,12 +43,10 @@ async def _create_web_server(http_addr, client):
                                    ('timeseries', parse_timeseries_params),
                                    ('server', parse_server_params)]]
 
-    return await juggler.listen(
-        host=http_addr.host,
-        port=http_addr.port,
-        ws_path=None,
-        index_path=None,
-        additional_routes=query_routes)
+    return await juggler.listen(addr=http_addr,
+                                ws_path=None,
+                                index_path=None,
+                                additional_routes=query_routes)
 
 
 async def _process_get_query(parse_params, client, req):

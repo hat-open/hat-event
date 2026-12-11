@@ -1,7 +1,7 @@
 import functools
 
 from hat import aio
-from hat import juggler
+from hat.drivers import juggler
 from hat.drivers import mcp
 from hat.drivers import net
 
@@ -88,8 +88,7 @@ async def _create_web_server(http_addr, client):
             call_cb=functools.partial(_process_query, client,
                                       rest.parse_server_params)))
 
-    return await juggler.listen(host=http_addr.host,
-                                port=http_addr.port,
+    return await juggler.listen(addr=http_addr,
                                 ws_path=None,
                                 index_path=None,
                                 additional_routes=[mcp_server.route])

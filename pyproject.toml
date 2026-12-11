@@ -1,6 +1,6 @@
 [project]
 name = "hat-event"
-version = "0.9.49"
+version = "0.9.50"
 description = "Hat event"
 readme = "README.rst"
 requires-python = ">=3.10"
@@ -8,9 +8,9 @@ license = "Apache-2.0"
 dependencies = [
     "appdirs ~=1.4.4",
     "hat-aio ~=0.7.15",
-    "hat-drivers ~=0.10.15",
+    "hat-drivers ~=0.10.16",
     "hat-json ~=0.6.9",
-    "hat-monitor ~=0.8.24",
+    "hat-monitor ~=0.8.25",
     "hat-sbs ~=0.7.7",
     "hat-util ~=0.6.25",
     "lmdb >=1.4.1, <1.7",
@@ -31,9 +31,9 @@ Documentation = "http://hat-event.hat-open.com"
 run = [
     "appdirs ~=1.4.4",
     "hat-aio ~=0.7.15",
-    "hat-drivers ~=0.10.15",
+    "hat-drivers ~=0.10.16",
     "hat-json ~=0.6.9",
-    "hat-monitor ~=0.8.24",
+    "hat-monitor ~=0.8.25",
     "hat-sbs ~=0.7.7",
     "hat-util ~=0.6.25",
     "lmdb >=1.4.1, <1.7",
